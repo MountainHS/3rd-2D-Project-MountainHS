@@ -489,7 +489,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: IWBFTL
+  m_text: Mini FTL
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 575f235b47e866d418f7df5e31df7e52, type: 2}
   m_sharedMaterial: {fileID: 690464860144957368, guid: 575f235b47e866d418f7df5e31df7e52, type: 2}
